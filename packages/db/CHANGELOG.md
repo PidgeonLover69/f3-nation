@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.19.0](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.18.0...pkg-db@0.19.0) (2026-12-31)
+
+
+### Features
+
+* **api:** let a job read automatic achievement rules and save awards in bulk ([#2579](https://github.com/F3-Nation/f3-nation/issues/2579)) ([122f810](https://github.com/F3-Nation/f3-nation/commit/122f810d80d245850e6e8177d3278d7a0b34e0b7))
+* **slackbot,db:** track cross-posted backblasts and Q lineups in bot tables ([#2610](https://github.com/F3-Nation/f3-nation/issues/2610)) ([2910db8](https://github.com/F3-Nation/f3-nation/commit/2910db8b95cc2258d594cefe1db40be05b747d98))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/shared bumped to 0.12.0
+
 ## [0.18.0](https://github.com/F3-Nation/f3-nation/compare/pkg-db@0.17.0...pkg-db@0.18.0) (2026-12-29)
 
 

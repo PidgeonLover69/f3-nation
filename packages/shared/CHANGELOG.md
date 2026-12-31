@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.0](https://github.com/F3-Nation/f3-nation/compare/pkg-shared@0.11.1...pkg-shared@0.12.0) (2026-12-31)
+
+
+### Features
+
+* **admin,api:** remove the OAuth Clients screen and its API routes ([#2600](https://github.com/F3-Nation/f3-nation/issues/2600)) ([e5b15c0](https://github.com/F3-Nation/f3-nation/commit/e5b15c0670bd1c05d342ae09b5bafa19a464f1bd))
+* **api:** let a job read automatic achievement rules and save awards in bulk ([#2579](https://github.com/F3-Nation/f3-nation/issues/2579)) ([122f810](https://github.com/F3-Nation/f3-nation/commit/122f810d80d245850e6e8177d3278d7a0b34e0b7))
+
 ## [0.11.1](https://github.com/F3-Nation/f3-nation/compare/pkg-shared@0.11.0...pkg-shared@0.11.1) (2026-12-28)
 
 

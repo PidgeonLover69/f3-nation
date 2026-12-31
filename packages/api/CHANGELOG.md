@@ -1,5 +1,24 @@
 # Changelog
 
+## [1.6.0](https://github.com/F3-Nation/f3-nation/compare/pkg-api@1.5.0...pkg-api@1.6.0) (2026-12-31)
+
+
+### Features
+
+* **admin,api:** remove the OAuth Clients screen and its API routes ([#2600](https://github.com/F3-Nation/f3-nation/issues/2600)) ([e5b15c0](https://github.com/F3-Nation/f3-nation/commit/e5b15c0670bd1c05d342ae09b5bafa19a464f1bd))
+* **api:** let a job read automatic achievement rules and save awards in bulk ([#2579](https://github.com/F3-Nation/f3-nation/issues/2579)) ([122f810](https://github.com/F3-Nation/f3-nation/commit/122f810d80d245850e6e8177d3278d7a0b34e0b7))
+* **slackbot,api:** base the Gloom Misery Index on the actual temperature ([#2539](https://github.com/F3-Nation/f3-nation/issues/2539)) ([1b644d9](https://github.com/F3-Nation/f3-nation/commit/1b644d939d4d487b78a3493696619bf2c46ac108))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/auth bumped to 0.3.9
+    * @acme/db bumped to 0.19.0
+    * @acme/shared bumped to 0.12.0
+    * @acme/validators bumped to 0.8.1
+
 ## [1.5.0](https://github.com/F3-Nation/f3-nation/compare/pkg-api@1.4.0...pkg-api@1.5.0) (2026-12-29)
 
 

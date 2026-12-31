@@ -1,5 +1,28 @@
 # Changelog
 
+## [7.6.0](https://github.com/F3-Nation/f3-nation/compare/api@7.5.0...api@7.6.0) (2026-12-31)
+
+
+### Features
+
+* **admin,api:** remove the OAuth Clients screen and its API routes ([#2600](https://github.com/F3-Nation/f3-nation/issues/2600)) ([e5b15c0](https://github.com/F3-Nation/f3-nation/commit/e5b15c0670bd1c05d342ae09b5bafa19a464f1bd))
+* **api:** let a job read automatic achievement rules and save awards in bulk ([#2579](https://github.com/F3-Nation/f3-nation/issues/2579)) ([122f810](https://github.com/F3-Nation/f3-nation/commit/122f810d80d245850e6e8177d3278d7a0b34e0b7))
+* **slackbot,api:** base the Gloom Misery Index on the actual temperature ([#2539](https://github.com/F3-Nation/f3-nation/issues/2539)) ([1b644d9](https://github.com/F3-Nation/f3-nation/commit/1b644d939d4d487b78a3493696619bf2c46ac108))
+
+
+### Bug Fixes
+
+* **map:** let a workout move to a different ao despite a short stored address ([#2558](https://github.com/F3-Nation/f3-nation/issues/2558)) ([80b82fc](https://github.com/F3-Nation/f3-nation/commit/80b82fcb020386e22a5913066f4f81a6696a2f5f))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @acme/api bumped to 1.6.0
+    * @acme/db bumped to 0.19.0
+    * @acme/shared bumped to 0.12.0
+
 ## [7.5.0](https://github.com/F3-Nation/f3-nation/compare/api@7.4.0...api@7.5.0) (2026-12-29)
 
 
